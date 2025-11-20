@@ -1,0 +1,176 @@
+Got you — here’s **exactly what your UX Design slide(s) should include** *based directly on the FBLA Coding & Programming rubric* (page 8 of your file) .
+
+I’ll tell you what to put, how to phrase it, and what visuals make it look pro.
+
+---
+
+# ✅ **What to Include on Your UX Design Slide(s)**
+
+The UX section of the rubric grades you on **three separate items**:
+
+1. **UX Design (User Journey, Design Rationale, Accessibility Features)**
+2. **User Interface Intuitiveness / Clear Instructions**
+3. **Navigation & Intelligent Feature**
+
+To hit *Exceeds Expectations*, your slide must clearly communicate all three.
+
+---
+
+# 🖥️ **Slide 1 — “UX Design Overview” (This covers the first rubric row)**
+
+### **Title: UX Design: Journey, Rationale & Accessibility**
+
+### **Content to Include:**
+
+### **1. User Journey Map (short + visual)**
+
+Add a simple 3-step flow:
+
+**Discovery → Browsing → Action**
+Example:
+
+* User opens app and sees recommended local businesses
+* User filters by category or rating
+* User views business profile, bookmarks, or reviews
+
+(Include a small visual flowchart — even 3 circles with arrows is enough.)
+
+---
+
+### **2. Design Rationale**
+
+Explain *why* you designed it this way:
+
+* Clean layout for fast decision-making
+* Colors chosen for visibility & readability
+* Buttons placed near thumb zones (mobile-friendly)
+* Consistent iconography for recognizability
+
+---
+
+### **3. Accessibility Features (this gets you the top score)**
+
+List at least 3:
+
+* High-contrast color palette
+* Large tappable buttons
+* Alternative text on images
+* Keyboard navigation support
+* Error messages that explain what went wrong
+* Color-blind–safe category colors
+
+---
+
+# 🖥️ **Slide 2 — “Intuitive Interface & Instructions”**
+
+This covers the section:
+
+> **“Program is intuitive and clear instructions are provided.”** 
+
+### **Include:**
+
+### **1. Why it’s intuitive**
+
+Bullet points like:
+
+* Minimal steps to complete every task
+* Predictable button placement
+* Clean categories and spacing
+* No clutter — one main action per screen
+
+### **2. Instructions integrated into the UI**
+
+Screenshot your sidebar or home page help text.
+
+Or list examples:
+
+* “Tap ‘Browse’ to explore local stores.”
+* “Swipe left to save a business.”
+* “Tap the bookmark icon to add favorites.”
+
+### **3. Error message clarity**
+
+* Red text + description (“Please enter a valid email format.”)
+* Prevents crashes
+* Tells the user what to do next
+
+---
+
+# 🖥️ **Slide 3 — “Navigation & Smart Feature”**
+
+This covers:
+
+> **“Users can easily navigate between pages” + “Intelligent Feature such as Q&A or smart filters.”** 
+
+### 🔹 **1. Navigation System**
+
+Show a visual screenshot of your nav bar or sidebar.
+
+Explain:
+
+* Clear navigation bar with icons + labels
+* Zero dead-ends — every screen links back
+* Interactive help menu
+
+### 🔹 **2. Intelligent Feature**
+
+You NEED this for full points.
+
+Possible examples for your app:
+
+* **Smart Recommendations** (“Top-rated near you”)
+* **Adaptive Filters** (“Auto-sort by most-reviewed today”)
+* **AI Q&A Button** (“Ask: ‘Best Indian restaurants?’ → instant filtered list”)
+* **Auto-Detect User Location** to show nearby businesses
+
+Write:
+
+> “We implemented an intelligent feature: Smart Recommendations based on user preferences & browsing history.”
+
+---
+
+# 🛠️ **Slide 4 — “User Input Validation”**
+
+This is part of UX too.
+
+Include:
+
+* Prevents blank reviews
+* Prevents invalid characters
+* Semantic validation (“Rating must be 1–5 stars.”)
+* Error messages guiding the user
+
+Add a small example:
+
+> ❌ “Please enter a review at least 5 characters long.”
+> ❌ “Business name must contain letters only.”
+
+---
+
+# 🎨 **BONUS: UX Slide Visual Tips**
+
+* Add **screenshots** of your actual UI
+* Use arrows pointing to accessibility features
+* Include before/after comparisons
+* Keep slides uncluttered — UX slides must *look* like good UX
+
+---
+
+# ⭐ Final Checklist to Max Out UX Points
+
+Your slides MUST show:
+
+✔ User Journey
+✔ Design Rationale
+✔ Accessibility Features
+✔ Clear Instructions
+✔ Intuitive Layout
+✔ Strong Navigation
+✔ Smart/Intelligent Feature
+✔ Syntactic + Semantic Input Validation
+
+If you include everything above, you’ll hit **9–10 points** in every UX category on the rubric.
+
+---
+
+If you want, I can **generate the exact slide text**, design your layout, or make a **fully script-ready speaking version** too.
